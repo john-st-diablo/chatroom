@@ -1,0 +1,31 @@
+*{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.bodyody {
+    background: linear-gradient(0deg, #191b1f, #696969);
+    width: 100%;
+    min-height: 100vh;
+    
+}
+
+.chats{
+    width: 500px;
+    height: 100%;
+    padding: 20px, 40px, 20px;
+    background-color: #5a6c86;
+    border-radius: 10px;
+    margin: auto;
+   
+}
+
+.chats h2{
+    padding: 10px 30px 10px;
+    margin: auto;
+    font-size: 30px;
+}
+
+div.logsign {
+    padding: 10px 30px 10px;
+    
+    background: blue;
+}

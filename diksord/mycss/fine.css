@@ -1,0 +1,173 @@
+*{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   
+    
+}
+.bodyody {
+    background: linear-gradient(0deg, #191b1f, #696969);
+    width: 100%;
+    
+    display: flex;
+}
+
+.chatsing {
+    color: rgb(224, 224, 224);
+}
+
+/* ----------Header---------- */
+
+.topheader{
+    background-color: #0c0a0a;
+    height: 100%;
+    padding: 10px;
+    margin-left: 5vw;
+    margin-top: 10vh;
+    display: grid;
+    color: #d5e0f7;
+    min-width: 10vmax;
+    width: 10vw;
+    border-radius: 20px;
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px;
+    text-align: center;
+}
+
+.topheader h2 {
+    color: #d5e0f7;
+    font-size: larger;
+    text-align: center;
+}
+
+.topheader .username {
+    color:#d5e0f7;
+    font-size: 1.2rem;
+}
+
+/* -----main chat area-------- */
+
+.themeat{
+    display: flex;
+    margin: 10px 30px;
+    padding: 2vmin 6vmin 0vmin;
+    align-items: center;
+}
+
+.chatnames {
+    background-color: #bdbfc5;
+    position: absolute;
+    padding: 5px 20px 5px;
+    margin-bottom: 40px;
+    display: inline-block;
+    user-select: none;
+    cursor: pointer;
+    min-width: 3rem;
+    max-width: 20vw;
+    border-radius: 10px;
+    border-style: inset;
+    border-width: 2px;
+}
+.chatnames:hover{
+    background-color: #737986c9;
+    border-style: outset;
+
+}
+
+.indchatcontainer{
+    background-color: #696969;
+    height: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    padding: 18px 10px 3px;
+    min-width: 30vw;
+    width: 50vw;
+}
+
+.inputs{
+    position: relative;
+    z-index: 2;
+    height: 40px;
+    width: 40px;
+    margin: 10px 0px 30px;
+
+}
+
+.chats h2 {
+    font-size: 20px;
+}
+
+.chats h3 {
+    font-size: 10px;
+    font: 'Franklin Gothic Medium';
+    font-weight: 100;
+    
+}
+
+
+
+/* SIGNUP AND LOGIN */
+
+
+input[type="text"]{
+    width: 10vw;
+    min-width: 150px;
+    height: 40px;
+    padding: 3px 5px 3px;
+    margin: 10px 5px 10px;
+}
+
+
+
+button {
+    align-items: center;
+    align-self: center;
+}
+
+div.userentry{
+    align-content: center;
+    background-color: blue;
+    height: 0vh;
+    width: 50vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    margin: auto;
+}
+
+.logins {
+    display: flex;
+    justify-content: center;
+    margin: 30px auto 30px;
+}
+
+
+
+/* New Chat Page */
+
+
+/* media queries */
+
+@media only screen and (max-width: 600px){
+    .bodyody{
+        width: 100%;
+       
+    }
+    .themeat{
+         margin: 3vw;
+         margin-left: 37vw;
+         padding: 1vmin 1vmin 1vmin;
+    }
+    .chatsing{
+        min-width: 30vw;
+        
+    }
+
+    .topheader{
+        margin-left: 1vw;
+        font-size: .7rem;
+        width: 30vw;
+        min-width: 25vw;
+        position: fixed;
+        height: 12rem;
+    }
+}
